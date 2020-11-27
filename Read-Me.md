@@ -1,0 +1,4 @@
+- how to run this app
+  - clone this project
+  - do "pod install" on Terminal (because pod's file are ignored on this Github)
+  - run
